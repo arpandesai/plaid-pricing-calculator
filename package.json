@@ -1,0 +1,44 @@
+{
+  "name": "plaid-pricing-calculator",
+  "version": "1.0.0",
+  "description": "Estimate your monthly Plaid API bill from your own rates. Library, command line tool and MCP server.",
+  "mcpName": "io.github.arpandesai/plaid-pricing-calculator",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "plaid-pricing-calculator": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "billing-rules.json"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "plaid",
+    "plaid-pricing",
+    "plaid-cost",
+    "pricing",
+    "calculator",
+    "open-banking",
+    "fintech",
+    "mcp",
+    "mcp-server"
+  ],
+  "homepage": "https://www.fintegrationfs.com/plaid-pricing-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arpandesai/plaid-pricing-calculator.git"
+  },
+  "author": "FintegrationFS (https://www.fintegrationfs.com)",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

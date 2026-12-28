@@ -1,0 +1,17 @@
+{
+  "source": "https://plaid.com/docs/account/billing/",
+  "checked": "2026-12-28",
+  "note": "Billing models only. Plaid does not publish per-product rates; they appear in your Plaid Dashboard or contract.",
+  "products": {
+    "auth": { "name": "Auth", "model": "one_time", "unit": "new Item" },
+    "identity": { "name": "Identity", "model": "one_time", "unit": "new Item" },
+    "transactions": { "name": "Transactions", "model": "subscription", "unit": "connected Item per month" },
+    "liabilities": { "name": "Liabilities", "model": "subscription", "unit": "connected Item per month" },
+    "investments_holdings": { "name": "Investments Holdings", "model": "subscription", "unit": "connected Item per month" },
+    "investments_transactions": { "name": "Investments Transactions", "model": "subscription", "unit": "connected Item per month" },
+    "balance": { "name": "Balance", "model": "per_request", "unit": "successful call" },
+    "identity_match": { "name": "Identity Match", "model": "per_request", "unit": "successful call" },
+    "transactions_refresh": { "name": "Transactions Refresh", "model": "per_request", "unit": "successful call" },
+    "assets": { "name": "Assets", "model": "flexible", "unit": "report (use your average cost; the fee varies with Items and days of history)" }
+  }
+}

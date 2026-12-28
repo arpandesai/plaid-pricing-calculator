@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.arpandesai/plaid-pricing-calculator",
+  "description": "Estimate a monthly Plaid API bill from your own rates, and look up how each product is billed.",
+  "repository": {
+    "url": "https://github.com/arpandesai/plaid-pricing-calculator",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.fintegrationfs.com/plaid-pricing-calculator",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "plaid-pricing-calculator",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "packageArguments": [{ "type": "positional", "value": "mcp" }]
+    }
+  ]
+}
